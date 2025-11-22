@@ -1,0 +1,6 @@
+*.pdf
+切割完成的文件/
+API转换结果/
+.env
+__pycache__/
+*.zip
